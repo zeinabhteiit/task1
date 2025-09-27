@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0; 
+}
+
+.card {
+    background-color: #e789f3; 
+    padding: 2.5rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    transition: background-color 0.5s ease; 
+}
+
+.card-title {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    color: #d7d1d7;
+}
+
+#color-toggle-button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background-color: #c027e3;
+    color: #e4dede;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.toggled-color {
+    background-color: #5b5959; 
+    color: #eee5e5;
+}
